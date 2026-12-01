@@ -1,0 +1,6 @@
+filename,true_class_id,true_class_name,predicted_class_id,predicted_class_name,loss
+image_06045.jpg,93,ball moss,4,sweet pea,6.802357196807861
+image_06581.jpg,25,grape hyacinth,28,stemless gentian,5.659244060516357
+image_03470.jpg,30,sweet william,32,garden phlox,4.871088027954102
+image_08128.jpg,57,gaura,19,balloon flower,4.347043037414551
+image_06618.jpg,3,canterbury bells,4,sweet pea,3.4677810668945312
